@@ -86,3 +86,57 @@ for salary in salaries:
     new_salary = salary * (1 + percent / 100)
 
     print(new_salary)
+
+
+# Користувач вводить кількість днів, після чого
+# температуру повітря кожного дня.
+# Збережіть температури у список
+# Для кожного дня порахуйте різницю температур з
+# попереднім днем.
+# Виправіть помилку в коді
+
+
+days = int(input("Введіть кількість днів: "))
+temperatures = []
+for i in range(days):
+    temperature = float(input(f"Введіть температуру за {i + 1}-й день: "))
+    temperatures.append(temperature)
+
+print("Температури:", temperatures)
+
+for i in range(1, days):
+    difference = temperatures[i] - temperatures[i - 1]
+    print(f"Різниця температур за {i + 1}-й день: {difference}")
+
+
+# Створіть застосунок банк. Є список з рахунками
+# клієнтів.
+# Користувач вибирає одну з команд
+# ● Додати клієнта
+# ● Видалити клієнта
+# ● Поповнити рахунок
+# ● Зняти кошти
+# ● Вихід
+# При додаванні клієнта, добавте рахунок в 0грн в
+# кінець списку.
+# В інших випадках запросіть ID(індекс) клієнта і якщо
+# він вірний, то проведіть операцію
+
+accounts = []
+
+while True:
+    print("1.- Menu: ")
+    print("2.- Add client")
+    print("3.- Delete client")
+    print("4.- Recharge account")
+    print("5.- Retire money")
+    print("6.- Exit")
+
+    options = int(input("Select what to do: "))
+
+    if options == 1:
+        accounts.append(0)
+        print(accounts)
+
+    elif options == 2:
+        index = int(input("Give me your ID: "))
