@@ -96,17 +96,17 @@
 # літер та цифр.
 
 
-text = input("Enter something: ")
-count = 0
-count1 = 0
-for ch in text:
-    if ch.isdigit():
-        count += 1
+# text = input("Enter something: ")
+# count = 0
+# count1 = 0
+# for ch in text:
+#     if ch.isdigit():
+#         count += 1
 
-    if ch.isalpha():
-        count1 += 1
+#     if ch.isalpha():
+#         count1 += 1
 
-print(f"There is {count} numbers and {count1} letters")
+# print(f"There is {count} numbers and {count1} letters")
 
 
 # Користувач вводить пароль поки не введе його
@@ -116,5 +116,23 @@ print(f"There is {count} numbers and {count1} letters")
 # ● Містити хоча б одну цифру
 # ● Містити хоча б одну літеру
 
+while True:
+    password = input("Enter the password: ")
 
-password = "Enter the password: "
+    letters = []
+    numbers = []
+
+    for letter in password:
+        if letter.isdigit():
+            numbers.append(letter)
+
+        elif letter.isalpha():
+            letters.append(letter)
+
+    if len(password) > 8 and len(numbers) >= 1 and len(letters) >= 1:
+        print("Correct passsword")
+        break
+
+    else:
+        print("Incorrect. Try again")
+        continue
