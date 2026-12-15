@@ -71,20 +71,72 @@
 # в закладі
 
 
-def order(name, size, num, milk="without milk", takeaway=False):
-    print(name)
-    print(size)
-    print(milk)
+# def order(name, size, num, milk="without milk", takeaway=False):
+#     print(name)
+#     print(size)
+#     print(milk)
 
-    if takeaway:
-        print("With you")
-    else:
-        print("In the shop")
+#     if takeaway:
+#         print("With you")
+#     else:
+#         print("In the shop")
 
-    if num == 0:
-        print("without sugar")
-    else:
-        print(f"{num} spoons of sugar")
+#     if num == 0:
+#         print("without sugar")
+#     else:
+#         print(f"{num} spoons of sugar")
 
 
-order("Latte", "medium", 2, "almond", True)
+# order("Latte", "medium", 2, "almond", True)
+
+
+# Напишіть функцію, яка повертає список речей для
+# подорожі.
+# Параметри:
+# ● int – кількість днів
+# ● str – пора року, за замовчуванням літо
+# ● list – список необхідних речей, за замовчуванням
+# паспорт, зарядка, гроші
+# ● list – список додаткових речей, за замовчуванням
+# порожній список
+# Результат: список з усіма необхідними речами
+# Логіка:
+# ● мають бути усі необхідні речі
+# ● якщо надворі літо, взяти сонцезахисний крем та
+# окуляри
+# ● якщо надворі зима, взяти шапку та рукавиці
+# ● якщо надворі осінь, взяти дощовик
+# ● якщо поїздка більше ніж на тиждень, взяти
+# додатковий одяг
+# ● якщо ще немає, додати додаткові речі
+# Відтестуйте цю функцію з різними наборами
+# параметрів та переконайтесь що вона не змінює списки
+# які ви передаєте як параметри
+
+
+def travel_things(days, season="summer", things=None, extra_things=None):
+    if things is None:
+        things = ["passport", "charger", "money"]
+
+    if season == "summer":
+        things.append("sunscreen")
+        things.append("sunglasses")
+    elif season == "winter":
+        things.append("hat")
+        things.append("gloves")
+
+    elif season == "autumn":
+        things.append("raincoat")
+
+    if days > 7:
+        things.append("extra clothes")
+
+    if extra_things is None:
+        extra_things = []
+    for thing in extra_things:
+        things.append(thing)
+
+    return things
+
+
+print(travel_things(9, "summer", ["passport", "book"]))
