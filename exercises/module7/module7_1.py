@@ -93,3 +93,86 @@ total = order_price + delivery
 print(f"The cost of the delivery: {delivery}")
 
 print(f"The total price is: {total}")
+
+
+# Напишіть функцію, яка відображає горизонтальну або
+# вертикальну лінію.
+# Параметри:
+# ● int - довжина лінії
+# ● str - символ для заповнення
+# ● bool - логічна змінна(назвіть її is_horizontal) чи
+# робити лінію горизонтальною
+# Приклад роботи:
+# ● ім’я_функції(7, “*”, True) – горизонтальна лінія з
+# семи зірочок
+# ● ім’я_функції(5, “|”, False) – вертикальна лінія з 5
+# паличок
+
+
+def line(length, symbol, is_horizontal):
+    if is_horizontal is True:
+        print(length * symbol)
+    else:
+        for i in range(length):
+            print(symbol)
+
+
+line(7, "*", True)
+line(5, "|", False)
+
+
+# У кінотеатрі діє акція, при купівлі від 4 квитків
+# знижка 10%
+# У кінотеатрі також є 2 види квитків:
+# ● звичайний – 150 грн
+# ● VIP – 250 грн
+# Напишіть функцію яка повертає вартість замовлення
+# Параметри:
+# ● int – кількість квитків
+# ● str – тип квитків(звичайний або VIP)
+# Результат: float, вартість покупки
+# З допомогою цієї функції(та можливо функцій з
+# попередніх завдань) напишіть програму
+# Програма має такі опції
+# 1. показати ціни на квитки
+# 2. купити квитки
+# 3. вихід
+# Користувач обирає варіант з меню поки не натисне
+# вихід
+# За потреби можете написати додаткові функції
+
+
+def price_order(amount_ticket, type_ticket):
+    if type_ticket == "Normal":
+        price = 150
+    elif type_ticket == "VIP":
+        price = 250
+
+    total = amount_ticket * price
+
+    if amount_ticket >= 4:
+        total = total * 0.9
+
+    return total
+
+
+while True:
+    print("1.- Show prices")
+    print("2.- Buy tickets")
+    print("3.- Exit")
+
+    option = int(input("Choose what to do: "))
+
+    if option == 1:
+        print("Normal tikcets: 150 hrivnia")
+        print("VIP tickets: 250 hrivnia")
+    elif option == 2:
+        amount = int(input("How many tickets do you want?: "))
+        type = input("What type of ticket do you want(Normal/VIP)?: ")
+
+    #     total = price_order(amount_ticket, type_ticket)
+
+    #     print(f"The total price is{total} hrivnia")
+
+    # elif option == 3:
+    #     break
