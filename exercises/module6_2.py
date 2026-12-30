@@ -45,7 +45,7 @@
 
 # line = input("Enter a phrase: ")
 
-# if line[-1] in ".?!":
+# if line[-1] in ".!?":
 #     print("This is a phrase that ends with !?.")
 
 # else:
@@ -70,8 +70,8 @@
 
 
 # text = input("Enter something: ")
-# text = text.lower()
-# text = text.replace(" ", "")
+# text = text.lower().replace(" ","")
+
 # if text == text[::-1]:
 #     print("It's a palindrom")
 
