@@ -37,7 +37,7 @@
 
 
 # text = input("Enter a phrase: ")
-# word = ("python")
+# word = "python"
 
 # print(len(text))
 
@@ -97,16 +97,16 @@
 
 
 # text = input("Enter something: ")
-# count = 0
-# count1 = 0
+# count_digit = 0
+# count_letter = 0
 # for ch in text:
 #     if ch.isdigit():
-#         count += 1
+#         count_digit += 1
 
 #     if ch.isalpha():
-#         count1 += 1
+#         count_letter += 1
 
-# print(f"There is {count} numbers and {count1} letters")
+# print(f"There is {count_digit} numbers and {count_letter} letters")
 
 
 # Користувач вводить пароль поки не введе його
@@ -119,20 +119,29 @@
 while True:
     password = input("Enter the password: ")
 
-    letters = []
-    numbers = []
+    # letters = []
+    # numbers = []
+
+    # for letter in password:
+    #     if letter.isdigit():
+    #         numbers.append(letter)
+
+    #     elif letter.isalpha():
+    #         letters.append(letter)
+
+    # if len(password) > 8 and len(numbers) >= 1 and len(letters) >= 1:
+    #     print("Correct passsword")
+    #     break
+
+    count_letters = 0
+    count_numbers = 0
 
     for letter in password:
         if letter.isdigit():
-            numbers.append(letter)
-
+            count_numbers += 1
         elif letter.isalpha():
-            letters.append(letter)
+            count_letters += 1
 
-    if len(password) > 8 and len(numbers) >= 1 and len(letters) >= 1:
-        print("Correct passsword")
+    if len(password) > 8 and count_numbers >= 1 and count_letters >= 1:
+        print("Correct password")
         break
-
-    else:
-        print("Incorrect. Try again")
-        continue

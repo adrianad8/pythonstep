@@ -37,10 +37,10 @@
 
 text = input("Enter a text: ")
 
-count_dots = 0
-count_quest = 0
-count_excl = 0
-num_phrases = 0
+# count_dots = 0
+# count_quest = 0
+# count_excl = 0
+# num_phrases = 0 # we don't need these because there's no +=
 
 count_dots = text.count(".")
 count_quest = text.count("?")
