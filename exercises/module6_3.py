@@ -9,14 +9,14 @@ numbers = [1, 8, -5, 9]
 
 print(numbers)
 
-for number in range(len(numbers)):
-    numbers[number] = numbers[number] * 3
+for i in range(len(numbers)):
+    numbers[i] = numbers[i] * 3
 
 print(numbers)
 
-for number in range(len(numbers)):
-    if number > 10:
-        numbers[number] = 0
+for i in range(len(numbers)):
+    if numbers[i] > 10:
+        numbers[i] = 0
 
 print(numbers)
 
@@ -33,14 +33,13 @@ while True:
     if number == -1:
         break
 
-    else:
-        numbers.append(number)
+    numbers.append(number)
 
 print(numbers)
 print(sum(numbers))
-print(min(numbers))
-print(max(numbers))
-print(sum(numbers) / len(numbers))
+print(f"The minimum is: {min(numbers)}")
+print(f" The maximum is: {max(numbers)}")
+print(f"The average is: {sum(numbers) / len(numbers)}")
 
 
 # Користувач вводить числа, поки не введе 0. Створіть
@@ -82,12 +81,12 @@ while True:
 
 
 percent = int(input("How much percent do you give a raise: "))
-for salary in salaries:
-    new_salary = salary * (1 + percent / 100)
-
-    print(new_salary)
 
 
+for i in range(len(salaries)):
+    salaries = salaries[i] * (1 + percent / 100)
+
+print(salaries)
 # Користувач вводить кількість днів, після чого
 # температуру повітря кожного дня.
 # Збережіть температури у список

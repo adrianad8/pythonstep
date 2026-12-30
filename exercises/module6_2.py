@@ -46,10 +46,10 @@
 # line = input("Enter a phrase: ")
 
 # if line[-1] in ".!?":
-#     print("This is a phrase that ends with !?.")
+#     print("This is a phrase that ends with punctuation")
 
 # else:
-#     print("This phrase doesn't end in .!?")
+#     print("This phrase doesn't end in punctuation")
 
 
 # Користувач вводить рядок. Перевірте чи перший
