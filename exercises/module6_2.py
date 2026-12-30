@@ -99,3 +99,6 @@
 
 line = input("Enter a phrase: ")
 symbol = input("Enter a symbol: ")
+
+
+index = len
